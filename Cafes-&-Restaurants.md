@@ -26,3 +26,10 @@ cafe_res
 ![](https://user-images.githubusercontent.com/78157650/146463998-f152a44d-716d-4686-81e5-9ec23737d1dd.png)
 _edited review below_
 ![](https://user-images.githubusercontent.com/78157650/146464254-370813cd-c8ad-415f-8d1c-d2acc6be75a6.png)
+
+
+
+***
+### Delete review
+* A review can be deleted and removed from the customer reviews section of the page, if the delete button is pressed.
+***
